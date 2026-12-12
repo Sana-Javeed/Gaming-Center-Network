@@ -1,6 +1,24 @@
 # Gaming-Center-Network
 Design and Implementation of a Gaming Center Network Using Cisco Packet Tracer.
 
+## 15. Project Information
+
+**Project Name:** Gaming Center Network with Network Security and Web Hosting
+
+**Student Name:** Sana Javeed
+
+**Registration Number:** INFT251101016
+
+**Program:** BS Information Technology
+
+**Course:** Computer Networks
+
+**Software:** Cisco Packet Tracer
+
+**Website:** GameVerse – Beyond Gaming
+
+**Student Signature:** Sana Javeed
+
 ## 1. Project Introduction
 
 The Gaming Center Network is a Computer Networks semester project designed and implemented using Cisco Packet Tracer.
@@ -192,7 +210,7 @@ The following tests are used to verify the project:
 - Enhanced network monitoring.
 - More advanced security configurations.
 
-  ## 13. Gaming Website – GameVerse
+## 13. Gaming Website – GameVerse
 
 The GameVerse website is developed using HTML, CSS, and JavaScript in a single HTML file.
 
@@ -218,7 +236,7 @@ The complete website source code is available in:
 3. Double-click `index.html`.
 4. The website will open in your browser.
 
-## 13. Conclusion
+## 14. Conclusion
 
 This project demonstrates the practical implementation of a Gaming Center Network using Cisco Packet Tracer.
 
@@ -227,23 +245,5 @@ It combines network designing, routing, switching, IP addressing, DHCP, DNS, web
 Through this project, practical knowledge of networking and web development has been improved.
 
 ---
-
-## 14. Project Information
-
-**Project Name:** Gaming Center Network with Network Security and Web Hosting
-
-**Student Name:** Sana Javeed
-
-**Registration Number:** INFT251101016
-
-**Program:** BS Information Technology
-
-**Course:** Computer Networks
-
-**Software:** Cisco Packet Tracer
-
-**Website:** GameVerse – Beyond Gaming
-
-**Student Signature:** Sana Javeed
 
 **Developed as a semester project for academic learning and practical implementation of computer networking concepts.**
