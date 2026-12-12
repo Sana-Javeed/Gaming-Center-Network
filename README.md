@@ -1,7 +1,7 @@
 # Gaming-Center-Network
 Design and Implementation of a Gaming Center Network Using Cisco Packet Tracer.
 
-## 15. Project Information
+## -Project Information
 
 **Project Name:** Gaming Center Network with Network Security and Web Hosting
 
