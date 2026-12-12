@@ -192,6 +192,32 @@ The following tests are used to verify the project:
 - Enhanced network monitoring.
 - More advanced security configurations.
 
+  ## 13. Gaming Website – GameVerse
+
+The GameVerse website is developed using HTML, CSS, and JavaScript in a single HTML file.
+
+### Website Features
+- Password-based login screen.
+- 12 interactive mini-games.
+- Player profile selection.
+- XP points and player levels.
+- Leaderboard.
+- Achievements and rewards.
+- Game search and category filters.
+- Daily challenges.
+- Game timer with pause and restart options.
+
+### Source Code
+The complete website source code is available in:
+
+`Website/index.html`
+
+### How to Run
+1. Download the repository.
+2. Open the Website folder.
+3. Double-click `index.html`.
+4. The website will open in your browser.
+
 ## 13. Conclusion
 
 This project demonstrates the practical implementation of a Gaming Center Network using Cisco Packet Tracer.
