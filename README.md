@@ -205,13 +205,19 @@ Through this project, practical knowledge of networking and web development has 
 ## 14. Project Information
 
 **Project Name:** Gaming Center Network with Network Security and Web Hosting
+
 **Student Name:** Sana Javeed
+
 **Registration Number:** INFT251101016
+
 **Program:** BS Information Technology
+
 **Course:** Computer Networks
+
 **Software:** Cisco Packet Tracer
+
 **Website:** GameVerse – Beyond Gaming
-**Student Signature:**
-Sana Javeed
+
+**Student Signature:** Sana Javeed
 
 **Developed as a semester project for academic learning and practical implementation of computer networking concepts.**
